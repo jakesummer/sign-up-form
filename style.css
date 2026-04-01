@@ -1,0 +1,8 @@
+@font-face {
+    font-family: 'Space Nova';
+    src: url('fonts/spacenova.woff2') format('woff2'),
+        url('fonts/spacenova.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
