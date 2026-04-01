@@ -21,34 +21,36 @@
             <legend>Sign up form</legend>
 
             <form action="" method="get">
-                <div>
-                    <label for="first-name">First Name</label>
-                    <input type="text" name="first-name" id="first-name" required>
+                <div class="form-row">
+                    <div>
+                        <label for="first-name">First Name</label>
+                        <input type="text" name="first-name" id="first-name" required>
+                    </div>
+                    <div>
+                        <label for="last-name">Last Name</label>
+                        <input type="text" name="last-name" id="last-name" required>
+                    </div>
                 </div>
 
-                <div>
-                    <label for="last-name">Last Name</label>
-                    <input type="text" name="last-name" id="last-name" required>
+                <div class="form-row">
+                    <div>
+                        <label for="email">Email</label>
+                        <input type="email" name="email" id="email" autocomplete="email" required>
+                    </div>
+                    <div>
+                        <label for="phone">Phone Number</label>
+                        <input type="tel"
+                            name="phone"
+                            id="phone"
+                            pattern="[0-9]*"
+                            inputmode="numeric"
+                            autocomplete="tel"
+                            title="Please submit numbers only!"
+                            required>
+                    </div>
                 </div>
 
-                <div>
-                    <label for="email">Email</label>
-                    <input type="email" name="email" id="email" autocomplete="email" required>
-                </div>
-
-                <div>
-                    <label for="phone">Phone Number</label>
-                    <input type="tel" 
-                        name="phone" 
-                        id="phone" 
-                        pattern="[0-9]*" 
-                        inputmode="numeric" 
-                        autocomplete="tel" 
-                        title="Please submit numbers only!" 
-                        required>
-                </div>
-
-                <div>
+                <div class="form-row destination-row">
                     <p>Where would you like to go?</p>
 
                     <div>
@@ -65,7 +67,7 @@
                     </div>
                 </div>
 
-                <div>
+                <div class="form-row">
                     <button type="submit">Sign up!</button>
                 </div>
             </form>
