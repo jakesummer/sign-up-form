@@ -161,13 +161,13 @@ em {
     width: 60vw;
     display: flex;
     flex-direction: column;
-    padding: 10px 70px 0;
+    padding: 20px 70px;
     background-color: #000000;
     color: white;
 }
 
 h2 {
-    margin-bottom: 25px;
+    margin-bottom: 30px;
     font-size: 35px;
     position: relative;
 }
@@ -189,7 +189,7 @@ form {
     display: flex;
     flex-direction: column;
     width: 100%;
-    gap: 25px;
+    gap: 20px;
 }
 
 .input-label-group{
@@ -337,7 +337,7 @@ button {
     color: var(--neutral-color);
     border: none;
     width: 100%;
-    padding: 0.7em;
+    padding: 0.6em;
     font-weight: bold;
     font-size: 2em;
     letter-spacing: 0.2em;
