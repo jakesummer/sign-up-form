@@ -87,11 +87,12 @@ body {
 
 .logo-section {
     position: absolute;
-    top: 26rem;
+    bottom: 0;
     left: 2rem;
     width: 100%;
-    padding: 12px;
-    color:aliceblue;
+    padding: 0 0 0 12px;
+    display: flex;
+    flex-direction: column;
 }
 
 .system-status-text {
@@ -141,6 +142,7 @@ em {
 .logo-section table {
     background-color: var(--neutral-color);
     width: 450px;
+    flex: 1;
 }
 
 .logo-section th {
