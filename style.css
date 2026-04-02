@@ -291,3 +291,13 @@ label:has(input[type="radio"]:checked) {
 .destination-label:has(input[type="radio"]:checked) > .radio-label {
     color: var(--primary-color);
 }
+
+
+.destination-label:hover {
+    background-color: #191919;
+    border-color: #262626;
+}
+
+.destination-label:hover > .radio-label {
+    color: var(--primary-color-dark);
+}
