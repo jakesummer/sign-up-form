@@ -208,7 +208,7 @@ form {
     gap: 15px;
 }
 
-label:not(.radio-label),
+label:not(.destination-label),
 legend {
     font-weight: bold;
     color: var(--primary-color);
@@ -273,7 +273,7 @@ input[type="radio"]:checked::before {
     visibility: visible;
 }
 
-.destination-row > div {
+.destination-label {
     border: 2px solid #161616;
     background-color: #0a0a0a;
     margin-bottom: 12px;
@@ -281,12 +281,13 @@ input[type="radio"]:checked::before {
     display: flex;
     align-items: center;
     gap: 20px;
+    font-size: 1em;
 }
 
-.destination-row > div:has(input[type="radio"]:checked) {
+label:has(input[type="radio"]:checked) {
     border-color: var(--primary-color-dark);
 }
 
-.destination-row > div:has(input[type="radio"]:checked) > label {
+.destination-label:has(input[type="radio"]:checked) > .radio-label {
     color: var(--primary-color);
 }
