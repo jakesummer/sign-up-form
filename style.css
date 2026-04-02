@@ -62,7 +62,7 @@ h1, h2, h3, h4, h5, h6 {
     --input-secondary-color: #3d3d3d;
     --dark-text-color: #9f9f9f;
     --logo-section-margins: 13px 0;
-    --input-padding: 15px 10px;
+    --input-padding: 15px 13px;
     --main-font: "Space Grotesk", system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
     --body-font: "Inter", system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
 }
@@ -219,6 +219,9 @@ input:not([type="radio"]) {
     background-color: var(--input-main-color);
     border: 1px solid var(--input-secondary-color);
     padding: var(--input-padding);
+    font-family: var(--body-font);
+    color: white;
+    font-size: 1.1em;
 }
 
 input::placeholder {
