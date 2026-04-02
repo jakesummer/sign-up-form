@@ -301,3 +301,24 @@ label:has(input[type="radio"]:checked) {
 .destination-label:hover > .radio-label {
     color: var(--primary-color-dark);
 }
+
+button {
+    background-color: var(--primary-color);
+    color: var(--neutral-color);
+    border: none;
+    width: 100%;
+    padding: 0.7em;
+    font-weight: bold;
+    font-size: 2em;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    -webkit-box-shadow:0px 0px 24px 0px rgba(0,238,255,0.9);
+    -moz-box-shadow: 0px 0px 24px 0px rgba(0,238,255,0.9);
+    box-shadow: 0px 0px 24px 0px rgba(0,238,255,0.9);
+}
+
+button:hover {
+    -webkit-box-shadow:0px 0px 47px 0px rgba(0,238,255,0.9);
+    -moz-box-shadow: 0px 0px 47px 0px rgba(0,238,255,0.9);
+    box-shadow: 0px 0px 47px 0px rgba(0,238,255,0.9);
+}
