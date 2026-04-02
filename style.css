@@ -234,6 +234,33 @@ input:focus {
     border-color: var(--primary-color);
 }
 
+.input-label-group {
+    position: relative;
+}
+
+input:not([type="radio"]):user-invalid:not(:placeholder-shown) {
+    border-color: #ff706c;
+}
+
+input:not([type="radio"]):user-invalid:not(:placeholder-shown) + .error-label::before {
+    content: url(imgs/error-icon.svg);
+    position: absolute;
+    right: 20px;
+    top: 35px;
+}
+
+input:not([type="radio"]):user-invalid + .error-label::after {
+    font-size: 0.8em;
+    font-weight: bold;
+    content: "Error: Invalid Input Detected";
+    color: #ff706c
+}
+
+input:not([type="radio"]):placeholder-shown:user-invalid + .error-label::after{
+    content: "Required Field: Awaiting Input";
+    color: #FFB800;
+}
+
 fieldset {
     border: none;
 }

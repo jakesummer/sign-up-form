@@ -34,29 +34,35 @@
                 <div class="input-label-group">
                     <label for="first-name">First Name</label>
                     <input type="text" name="first-name" id="first-name" placeholder="Commander" required>
+                    <span class="error-label"></span>
                 </div>
                 <div class="input-label-group">
                     <label for="last-name">Last Name</label>
                     <input type="text" name="last-name" id="last-name" placeholder="Surname" required>
+                    <span class="error-label"></span>
                 </div>
             </div>
 
+            
+            
             <div class="form-row input-label-group">
                 <label for="email">Email</label>
                 <input type="email" name="email" id="email" autocomplete="email" placeholder="commander@starfleet.com" required>
+                <span class="error-label"></span>
             </div>
             
             <div class="form-row input-label-group">
                 <label for="phone">Phone Number</label>
                 <input type="tel"
-                    name="phone"
-                    id="phone"
-                    pattern="[0-9]*"
-                    inputmode="numeric"
-                    autocomplete="tel"
-                    title="Please submit numbers only!"
-                    placeholder="+0 (123) 456-7890"
-                    required>
+                name="phone"
+                id="phone"
+                pattern="[0-9]*"
+                inputmode="numeric"
+                autocomplete="tel"
+                title="Please submit numbers only!"
+                placeholder="+0 (123) 456-7890"
+                required>
+                <span class="error-label"></span>
             </div>
 
             <fieldset class="form-row destination-row">
