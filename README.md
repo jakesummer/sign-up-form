@@ -7,7 +7,7 @@ Live Site: https://jakesummer.github.io/space-sign-up-form/
 ![Site Preview showing input error messages](https://i.imgur.com/WGL3yQX.png)
 
 ## Credits
-Background Image: https://unsplash.com/photos/astronaut-standing-on-gray-sand-e5eDHbmHprg
-Main Font: https://fonts.google.com/selection
-Body Font: https://fonts.google.com/specimen/Inter
-Warning Icon: https://fonts.google.com/icons
+* Background Image: https://unsplash.com/photos/astronaut-standing-on-gray-sand-e5eDHbmHprg
+* Main Font: https://fonts.google.com/selection
+* Body Font: https://fonts.google.com/specimen/Inter
+* Warning Icon: https://fonts.google.com/icons
